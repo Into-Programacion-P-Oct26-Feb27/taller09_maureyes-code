@@ -1,3 +1,12 @@
+
+
+
+Integrantes: Mauricio Reyes- Leopoldo Diaz
+
+
+
+
+
 # Taller 9 (Laboratorio)
 ## Construcción de programas usando arreglos unidimensionales
 
