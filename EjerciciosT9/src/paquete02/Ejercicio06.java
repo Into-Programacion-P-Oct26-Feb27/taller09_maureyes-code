@@ -51,15 +51,19 @@ public class Ejercicio06 {
 
                 if (tazas > 0) {
                     subtotalPedido = tazas * precios[opcion - 1];
-                    tazasCompradas[opcion - 1] = tazasCompradas[opcion - 1] + tazas;
-                    subtotalCafes[opcion - 1] = subtotalCafes[opcion - 1] + subtotalPedido;
+                    tazasCompradas[opcion - 1] = tazasCompradas[opcion - 1] 
+                            + tazas;
+                    subtotalCafes[opcion - 1] = subtotalCafes[opcion - 1] 
+                            + subtotalPedido;
                     totalGeneral = totalGeneral + subtotalPedido;
 
                     System.out.println(String.format(
-                            "Pedido registrado: %s (%d t), valor a cancelar $%.2f",
+                            "Pedido registrado: %s (%d t), valor a cancelar "
+                                    + "$%.2f",
                             cafes[opcion - 1], tazas, subtotalPedido));
                 } else {
-                    System.out.println("El numero de tazas debe ser mayor que cero.");
+                    System.out.println("El numero de tazas debe ser mayor que "
+                            + "cero.");
                 }
             } else {
                 System.out.println("Opcion no valida. Intente de nuevo.");
@@ -73,11 +77,11 @@ public class Ejercicio06 {
             }
         }
 
-        cadenaAcumuladora = "\nEl usuario ha comprado:\n\n";
+        cadenaAcumuladora = "\nEl cliente ha comprado:\n\n";
         for (i = 0; i < cafes.length; i = i + 1) {
             if (tazasCompradas[i] > 0) {
                 cadenaAcumuladora = cadenaAcumuladora
-                        + String.format("  %s (%d t), valor a cancelar $%.2f\n",
+                        + String.format("%s (%d t), valor a cancelar $%.2f\n",
                                 cafes[i],
                                 tazasCompradas[i],
                                 subtotalCafes[i]);
